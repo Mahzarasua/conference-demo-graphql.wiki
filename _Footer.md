@@ -1,1 +1,1 @@
-![Mr Robot](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.unfantasmaenelsistema.com%2F2019%2F10%2Finstalando-fsociety-todas-las-herramientas-de-mr-robot%2F&psig=AOvVaw20P46kY4Zwqubv1SnNotyH&ust=1610763150371000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDgqb7unO4CFQAAAAAdAAAAABAa)
+![](https://media-exp1.licdn.com/dms/image/C4E03AQF8QdpW3TiZWA/profile-displayphoto-shrink_200_200/0/1574654145575?e=1616025600&v=beta&t=KliNCyVGczNKx8LR_yPWttxqYbTO5E14uaxmmpZeq8o)
