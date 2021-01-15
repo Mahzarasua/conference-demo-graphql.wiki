@@ -1,1 +1,1 @@
-![](https://media-exp1.licdn.com/dms/image/C4E03AQF8QdpW3TiZWA/profile-displayphoto-shrink_200_200/0/1574654145575?e=1616025600&v=beta&t=KliNCyVGczNKx8LR_yPWttxqYbTO5E14uaxmmpZeq8o)
+<img src="https://www.clipartmax.com/png/middle/170-1701504_trojan-helmet-helmet-8-bit.png" alt="Trojan Helmet - Helmet 8 Bit@clipartmax.com">
