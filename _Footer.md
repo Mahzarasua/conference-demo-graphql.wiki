@@ -1,1 +1,1 @@
-<img src="https://www.clipartmax.com/png/middle/170-1701504_trojan-helmet-helmet-8-bit.png" alt="Trojan Helmet - Helmet 8 Bit@clipartmax.com">
+<img src="https://www.clipartmax.com/png/small/170-1701504_trojan-helmet-helmet-8-bit.png" alt="Trojan Helmet - Helmet 8 Bit @clipartmax.com">
