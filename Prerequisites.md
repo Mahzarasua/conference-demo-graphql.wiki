@@ -1,4 +1,4 @@
-Follow this guide to install a Postgre DB: https://github.com/dlbunker/ps-first-spring-boot-app
+Follow this [guide](https://github.com/dlbunker/ps-first-spring-boot-app) to install a Postgre DB: 
 
 Steps:
 1. Install [Docker](https://www.docker.com/products/docker-desktop)
